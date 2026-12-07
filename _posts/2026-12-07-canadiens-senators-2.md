@@ -83,7 +83,7 @@ Troisième période. Douze minutes tranquilles. Le phare était presque fini. Il
 
 À 13:20, **Stephen Halliday** marque d'un tir sec, sur des passes de Tyler Kleven et de Nick Cousins. 2-1 Ottawa. Trente-neuf secondes. Le chat a traversé la table d'un bout à l'autre, et mon phare s'est retrouvé en morceaux sur le tapis, avec la moitié de la mer sous le divan.
 
-Et comme si ce n'était pas assez, à 14:11, le Canadien écope d'une punition pour avoir eu trop de joueurs sur la glace. En retard d'un but. C'est comme chercher ses morceaux en se marchant dessus. **Jakub Dobes** a fini par regagner le banc en fin de match. Rien n'a passé. Ersson était encore le cadre en bois.
+Et comme si ce n'était pas assez, à 14:11, le Canadien écope d'une punition pour avoir eu trop de joueurs sur la glace. En retard d'un but. C'est comme chercher ses morceaux en se marchant dessus. **Dobes** a fini par regagner le banc en fin de match. Rien n'a passé. Ersson était encore le cadre en bois.
 
 ### La boule de cristal
 
@@ -98,9 +98,9 @@ Pour être honnête : le score est faux et il n'y a pas eu de prolongation. Alor
 - **Nick Suzuki** : le seul but du Canadien, sans aide, avec **six tirs**.
 - **Dylan Larkin** : **sept tirs**, le plus au club. Aucun n'est rentré, mais il a essayé tous les morceaux de la boîte.
 - **Juraj Slafkovský**, deuxième étoile sans point : **cinq tirs**, **trois mises en échec**, un tir bloqué.
-- **Lane Hutson** : **27:30** de temps de glace, le plus au match. Un dimanche complet penché sur la table.
-- **Florian Xhekaj** : **huit mises en échec** en **9:36**. Il a frappé tout ce qui bougeait, sauf le chat.
-- **Jakub Dobes** : **17 arrêts sur 19 tirs**. Dix-neuf tirs, deux buts, et les deux dans la même minute.
+- **Hutson** : **27:30** de temps de glace, le plus au match. Un dimanche complet penché sur la table.
+- **F. Xhekaj**, l'attaquant : **huit mises en échec** en **9:36**. Il a frappé tout ce qui bougeait, sauf le chat.
+- **Dobes** : **17 arrêts sur 19 tirs**. Dix-neuf tirs, deux buts, et les deux dans la même minute.
 
 ### Le mot de la fin
 
@@ -140,7 +140,7 @@ At 12:41, **Dylan Cozens** scored on a snap shot, from Andre Burakovsky and **Ti
 
 At 13:20, **Stephen Halliday** scored on a snap shot, from Tyler Kleven and Nick Cousins. 2–1 Ottawa. Thirty-nine seconds. The cat walked the full length of the table, and my lighthouse ended up in pieces on the rug, with half the sea under the sofa.
 
-And as if that were not enough, at 14:11 the Canadiens were called for too many men on the ice. Down a goal. That is like looking for your pieces while standing on them. **Jakub Dobes** eventually headed to the bench late in the game. Nothing got through. Ersson was still the wooden frame.
+And as if that were not enough, at 14:11 the Canadiens were called for too many men on the ice. Down a goal. That is like looking for your pieces while standing on them. **Dobes** eventually headed to the bench late in the game. Nothing got through. Ersson was still the wooden frame.
 
 ### The crystal ball
 
@@ -155,9 +155,9 @@ To be fair: the score was wrong and there was no overtime. So I was only half ri
 - **Nick Suzuki**: Montréal's only goal, unassisted, on **six shots**.
 - **Dylan Larkin**: **seven shots**, the most on the team. None went in, but he tried every piece in the box.
 - **Juraj Slafkovský**, second star without a point: **five shots**, **three hits**, one blocked shot.
-- **Lane Hutson**: **27:30** of ice time, the most in the game. A full Sunday hunched over the table.
-- **Florian Xhekaj**: **eight hits** in **9:36**. He hit everything that moved, except the cat.
-- **Jakub Dobes**: **17 saves on 19 shots**. Nineteen shots, two goals, and both in the same minute.
+- **Hutson**: **27:30** of ice time, the most in the game. A full Sunday hunched over the table.
+- **F. Xhekaj**, the forward: **eight hits** in **9:36**. He hit everything that moved, except the cat.
+- **Dobes**: **17 saves on 19 shots**. Nineteen shots, two goals, and both in the same minute.
 
 ### Last word
 
